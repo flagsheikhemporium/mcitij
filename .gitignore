@@ -1,0 +1,28 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Data: never commit the raw Kaggle CSVs or the warehouse file
+data/raw/*
+!data/raw/.gitkeep
+data/warehouse/*
+!data/warehouse/.gitkeep
+*.duckdb
+*.duckdb.wal
+*.csv
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ...but the small mining result files ARE committed (see handoff/PHASE4_SHARED_CONTRACT.md)
+!reports/results/*.csv
